@@ -10,6 +10,24 @@ A role-based college portal built to bring common academic and administrative wo
   <img src="https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
 </p>
 
+## 🌐 Live Demo
+
+**Frontend preview:** [Open Smart College Portal](https://Govindmadhav07.github.io/smart-college-portal-new/)
+
+The frontend is published through GitHub Pages. Features that read or write data require the backend API and database to be running and correctly configured; use the local setup below when those services are unavailable.
+
+## 📸 Screenshots
+
+Real application screenshots are not yet included in this repository. Add screenshots captured from the running application to `docs/screenshots/` before presenting the project publicly. Recommended captures:
+
+- Home page with the Student, Teacher, and Admin login options
+- Student dashboard
+- Attendance or results page
+- Teacher dashboard and assignment review page
+- Admin dashboard
+
+Avoid screenshots that expose real student records, email addresses, phone numbers, credentials, API keys, or payment details.
+
 ## Overview
 
 The Smart College Portal is a web application developed to organize college-related information and workflows in one place. It provides separate areas for students, teachers, and administrators, with role-specific pages and protected routes.
