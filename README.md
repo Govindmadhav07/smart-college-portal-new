@@ -1,204 +1,201 @@
-# 🎓 Smart College Portal
+# 🎓 Smart College Management & Student Portal
 
-### 🚀 A Modern Web-Based College Management System
+A role-based college portal built to bring common academic and administrative workflows into one web application for students, teachers, and administrators.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/React-2026-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+<p align="left">
+  <img src="https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Vite-Build%20Tool-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
   <img src="https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-Framework-black?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/Express.js-API-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
   <img src="https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
 </p>
 
-<p align="center">
-  <b>A centralized digital platform for students, teachers, and administrators.</b>
-</p>
+## Overview
 
----
+The Smart College Portal is a web application developed to organize college-related information and workflows in one place. It provides separate areas for students, teachers, and administrators, with role-specific pages and protected routes.
 
-## 🌟 About the Project
+The frontend uses React and Vite. The backend is a Node.js and Express application that exposes API routes and connects to MongoDB through Mongoose.
 
-**Smart College Portal** is a web-based application designed to simplify academic and administrative activities within a college. It brings important services together in one place, helping users access information through a role-oriented interface.
+## Features
 
-The project is built using modern web technologies, including React, Vite, Node.js, Express.js, and MongoDB.
+### Student
+- Student login and protected dashboard
+- Attendance and results pages
+- Assignment listing and submission interface
+- Notices
+- Student fee page
 
-## ✨ Key Features
+### Teacher
+- Teacher login and protected dashboard
+- Student-related pages
+- Attendance management interface
+- Marks and marks-report pages
+- Assignment management and review interface
 
-- 🔐 **Role-Based Login** — Separate login flows for students, teachers, and administrators.
-- 👨‍🎓 **Student Management** — Access student-related information and records.
-- 📅 **Attendance Management** — Support attendance-related academic activities.
-- 📊 **Results & Marks** — Access examination results and marks features.
-- 📝 **Assignment Management** — Manage assignment details and deadlines.
-- 📤 **Assignment Submission** — Code for document uploads and submission tracking.
-- 👨‍🏫 **Teacher Review** — Interface for reviewing submissions and recording marks and feedback.
-- 📢 **Notice Board** — Access college notices and announcements.
-- 💰 **Fee Management** — Existing fee-related pages and payment integration.
-- ☁️ **Cloud Deployment** — Frontend and backend deployment support.
+### Administrator
+- Admin login and protected dashboard
+- Student and teacher management pages
+- Course management
+- Notice management
+- Fee management interface
 
-## 🛠️ Tech Stack
+> Feature availability in the codebase does not by itself confirm that every workflow is production-ready. Validate login, API permissions, database operations, payments, uploads, and deployment in a test environment before relying on them.
 
-| Technology | Purpose |
+## Technology Stack
+
+| Layer | Technologies |
 |---|---|
-| ⚛️ React.js | Frontend user interface |
-| ⚡ Vite | Frontend development and build tool |
-| 🟢 Node.js | Backend runtime |
-| 🚂 Express.js | REST API and server routes |
-| 🍃 MongoDB | Database |
-| 🦫 Mongoose | Database modelling |
-| 🔑 JWT | Authentication for protected submission routes |
-| 📁 Multer | File-upload handling |
-| ☁️ Cloudinary | Configured assignment document storage |
-| 💳 Razorpay | Existing payment integration |
-| ▲ Vercel | Frontend hosting |
-| 🚀 Render | Backend hosting |
-| 🐙 Git & GitHub | Version control |
+| Frontend | React, React Router, Vite |
+| Backend | Node.js, Express.js |
+| Database | MongoDB, Mongoose |
+| Authentication | JSON Web Tokens (JWT), bcryptjs |
+| File handling | Multer |
+| Payments | Razorpay SDK dependency (integration requires configuration and testing) |
+| Version control | Git, GitHub |
 
-## 🏗️ System Architecture
+## Application Structure
 
 ```text
-       👨‍🎓 Student
-       👨‍🏫 Teacher
-       🛡️ Administrator
-              |
-              ▼
-     ⚛️ React + Vite Frontend
-              |
-          REST API
-              |
-              ▼
-     🟢 Node.js + Express
-          /         \
-         ▼           ▼
-   🍃 MongoDB     ☁️ Cloudinary
-   App Records    Uploaded Files
+smart-college-portal-new/
+├── public/                 # Static frontend assets
+├── src/                    # React pages, components and styles
+├── server/
+│   ├── models/             # Mongoose models
+│   ├── routes/             # Express API routes
+│   ├── uploads/            # Upload directory
+│   ├── server.js           # Backend entry point
+│   └── package.json        # Backend scripts and dependencies
+├── index.html
+├── package.json            # Frontend scripts and dependencies
+├── vite.config.js
+└── README.md
 ```
 
-## 📂 Project Structure
+## Run Locally
 
-```text
-smart-college-management-portal/
-│
-├── 📁 src/                 # React frontend
-├── 📁 public/              # Static assets
-├── 📁 server/
-│   ├── 📁 models/          # MongoDB models
-│   ├── 📁 routes/          # API routes
-│   ├── 📁 middleware/      # Authentication middleware
-│   ├── 📁 uploads/         # Local upload directory, if used
-│   ├── 📄 server.js        # Backend entry point
-│   └── 📄 package.json     # Backend dependencies
-│
-├── 📄 .gitignore
-├── 📄 package.json
-└── 📄 README.md
-```
+### Prerequisites
+- Node.js and npm
+- MongoDB connection string (local or hosted)
+- Git
 
-## ⚙️ Installation & Setup
-
-### 1️⃣ Clone the Repository
+### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Govindmadhav07/smart-college-management-portal.git
-cd smart-college-management-portal
+git clone https://github.com/Govindmadhav07/smart-college-portal-new.git
+cd smart-college-portal-new
 ```
 
-### 2️⃣ Install Frontend Dependencies
+### 2. Install frontend dependencies
 
 ```bash
 npm install
 ```
 
-### 3️⃣ Configure Environment Variables
+### 3. Configure backend environment
 
-Create a `server/.env` file and add the variable names required by your backend:
+Create a file named `server/.env`. Do not commit this file.
+
+Use the variable names required by the backend:
 
 ```env
 PORT=5000
 MONGO_URI=your_mongodb_connection_string
-JWT_SECRET=your_jwt_secret
-CLOUDINARY_CLOUD_NAME=your_cloud_name
-CLOUDINARY_API_KEY=your_api_key
-CLOUDINARY_API_SECRET=your_api_secret
+JWT_SECRET=replace_with_a_long_random_secret
+RAZORPAY_KEY_ID=your_razorpay_key_id
+RAZORPAY_KEY_SECRET=your_razorpay_key_secret
 ```
 
-🔒 **Security:** Never upload real credentials or `.env` files to GitHub.
+Only add optional service variables when the corresponding code uses them. Keep all real secrets in local environment configuration or your hosting provider's environment settings.
 
-### 4️⃣ Install Backend Dependencies
+### 4. Install backend dependencies
 
 ```bash
 cd server
 npm install
 ```
 
-### 5️⃣ Start the Backend
+### 5. Start the backend
 
-```bash
-npm start
-```
-
-Use the start command configured in `server/package.json`. If no `start` script exists, use the script defined for your backend.
-
-### 6️⃣ Start the Frontend
-
-Open another terminal in the project root:
+From the `server` directory:
 
 ```bash
 npm run dev
 ```
 
-Open the local URL shown by Vite, commonly `http://localhost:5173`.
+The backend entry point currently listens on port `5000`.
 
-## 🧪 Testing
+### 6. Start the frontend
 
-The project has undergone development checks, including frontend build, backend syntax, local server startup, and protected endpoint behavior.
+Open a second terminal in the repository root:
 
-Before considering all features production-ready, verify:
+```bash
+npm run dev
+```
 
-- [ ] Student, teacher, and administrator login
-- [ ] Attendance and results pages
-- [ ] Assignment list and file upload
-- [ ] Cloudinary file storage and MongoDB submission record
-- [ ] Teacher review, marks, and feedback
-- [ ] Notices and fee-related workflows
-- [ ] Deployed frontend and backend integration
+Open the local URL printed by Vite (commonly `http://localhost:5173`).
 
-⚠️ **Current status:** The assignment upload interface and complete upload-to-review workflow still require end-to-end verification.
+## Available Scripts
 
-## 🌐 Deployment
+### Frontend (repository root)
 
-- **Frontend:** Vercel
-- **Backend:** Render
-- **Database:** MongoDB
-
-Configure the correct backend API URL, environment variables, and CORS settings for your deployment.
-
-## 🔮 Future Enhancements
-
-- 📩 Assignment deadline notifications
-- 📚 Assignment submission history
-- 🔍 Teacher filters for assignments and students
-- 📈 Improved academic reports and analytics
-- 🔗 Optional integration of assignment marks with the Results module
-- 🧪 Automated API and end-to-end tests
-- 📱 Further improvements to mobile usability
-
-## 👨‍💻 Contributors
-
-| Name | Role |
+| Command | Description |
 |---|---|
-| **Govind Madhav** | Project Developer |
-| **Agni Kumar** | Project Developer |
+| `npm run dev` | Start the Vite development server |
+| `npm run build` | Build the frontend for production |
+| `npm run lint` | Run ESLint |
+| `npm run preview` | Preview the production build locally |
 
-## 🎯 Project Goal
+### Backend (`server/`)
 
-To provide a structured digital platform that makes common college activities easier to access and manage through modern web technologies.
+| Command | Description |
+|---|---|
+| `npm run dev` | Start the backend with nodemon |
+| `npm start` | Start the backend with Node.js |
+
+## API Route Groups
+
+The Express server registers these API route prefixes:
+
+- `/api/auth`
+- `/api/students`
+- `/api/teachers`
+- `/api/courses`
+- `/api/notices`
+- `/api/attendance`
+- `/api/results`
+- `/api/assignments`
+- `/api/fees`
+
+The root route (`/`) and `/api/test` provide simple server status responses.
+
+## Security Notes
+
+- Never commit `.env` files, API keys, database credentials, or JWT secrets.
+- Use unique, strong secrets for each environment.
+- Restrict CORS to trusted frontend origins before production use.
+- Protect role-specific API endpoints on the server, not only in the frontend.
+- Rotate any credentials that have previously been committed to a public repository.
+
+## Deployment
+
+The codebase has previously been configured for separate frontend and backend hosting. Deployment status and live URLs should be verified before use; configure environment variables and allowed frontend origins in the hosting dashboard.
+
+## Contributors
+
+| Contributor | Contribution |
+|---|---|
+| Govind Madhav | Project development |
+| Agni Kumar | Project development |
+
+## Future Improvements
+
+- Add automated API and end-to-end tests
+- Improve form validation and error handling
+- Add assignment submission history and deadline notifications
+- Strengthen role-based authorization and audit logging
+- Improve responsive layouts and accessibility
+- Document verified deployment URLs and add application screenshots
 
 ---
 
-<p align="center">
-  ⭐ <b>If you find this project useful, consider giving the repository a star!</b> ⭐
-</p>
-
-<p align="center">
-  Made with ❤️ using React, Node.js & MongoDB
-</p>
-
+**Developed as an academic project using React, Node.js, Express, and MongoDB.**
