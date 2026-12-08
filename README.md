@@ -93,19 +93,22 @@ npm install
 
 ### 3. Configure backend environment
 
-Create a file named `server/.env`. Do not commit this file.
+Copy `server/.env.example` to `server/.env`, then replace the placeholders with your own credentials. On Windows PowerShell, run this from the repository root:
 
-Use the variable names required by the backend:
+```powershell
+Copy-Item server/.env.example server/.env
+```
+
+The backend reads these variables:
 
 ```env
-PORT=5000
 MONGO_URI=your_mongodb_connection_string
 JWT_SECRET=replace_with_a_long_random_secret
 RAZORPAY_KEY_ID=your_razorpay_key_id
 RAZORPAY_KEY_SECRET=your_razorpay_key_secret
 ```
 
-Only add optional service variables when the corresponding code uses them. Keep all real secrets in local environment configuration or your hosting provider's environment settings.
+The current backend server listens on port `5000`. Keep your real credentials in the local `server/.env` file or your hosting provider's environment settings. Never commit `server/.env`.
 
 ### 4. Install backend dependencies
 
